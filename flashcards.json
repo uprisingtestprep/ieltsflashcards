@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "format_overview",
+  "front": "How many questions are in IELTS Listening?",
+  "back": "Forty, across four recordings."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How long is IELTS Reading?",
+  "back": "Sixty minutes, with forty questions in three sections."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How long is IELTS Writing?",
+  "back": "Sixty minutes for two tasks."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How long is IELTS Speaking?",
+  "back": "About eleven to fourteen minutes in three parts."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What is the total test time?",
+  "back": "About two hours and forty five minutes."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What are the four IELTS skills?",
+  "back": "Listening, Reading, Writing and Speaking."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What scale does IELTS use?",
+  "back": "Bands from 0 to 9 for each skill, plus an overall band."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Which two parts are the same in both modules?",
+  "back": "Listening and Speaking."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Which two parts differ between Academic and General Training?",
+  "back": "Reading and Writing."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What is Academic Writing Task 1?",
+  "back": "Describing a graph, table, chart, map or process in at least 150 words."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What is General Training Writing Task 1?",
+  "back": "A letter responding to a situation, in at least 150 words."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What is Writing Task 2?",
+  "back": "An essay of at least 250 words that counts twice as much as Task 1."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What are the three Speaking parts?",
+  "back": "Introduction and interview, long turn on a cue card, and a two way discussion."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How long is the Speaking Part 2 preparation?",
+  "back": "One minute, before speaking for one to two minutes."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How is the overall band calculated?",
+  "back": "As the average of the four skill bands, rounded to the nearest half or whole band."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How is an average of 6.75 rounded?",
+  "back": "Up to 7.0."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How is an average of 6.625 rounded?",
+  "back": "To 6.5."
+ },
+ {
+  "domain": "format_overview",
+  "front": "How is an average of 6.125 rounded?",
+  "back": "Down to 6.0."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Who usually takes Academic?",
+  "back": "People applying for university study, or professional registration where Academic is requested."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Who usually takes General Training?",
+  "back": "People applying for work, training or migration, depending on the receiving authority."
+ },
+ {
+  "domain": "format_overview",
+  "front": "When is the written part taken?",
+  "back": "Listening, Reading and Writing on the same day, without breaks."
+ },
+ {
+  "domain": "format_overview",
+  "front": "When can Speaking be taken?",
+  "back": "On the same day or up to about a week before or after, for paper tests."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Does IELTS have a pass mark?",
+  "back": "No, each institution sets the band it requires."
+ },
+ {
+  "domain": "format_overview",
+  "front": "Is each recording heard more than once in Listening?",
+  "back": "No, each recording is played once only."
+ },
+ {
+  "domain": "format_overview",
+  "front": "What are the four Listening settings in order?",
+  "back": "Social conversation, social monologue, educational discussion, academic lecture."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Which providers offer IELTS in Germany?",
+  "back": "IDP and the British Council."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Which organisations co-own IELTS?",
+  "back": "The British Council, IDP IELTS and Cambridge University Press & Assessment."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Why must the booking name match your ID?",
+  "back": "Centres check identity, and a mismatch can lead to refused entry."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Which module is usually required for university study?",
+  "back": "Academic, but check the receiving university's own requirement."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What is General Training designed for?",
+  "back": "Work experience, training programmes and migration."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Can you take Academic and General Training in one sitting?",
+  "back": "No. Each test booking covers one module."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Which parts are taken on the same day without a break?",
+  "back": "Listening, Reading and Writing."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "When can Speaking be held in the paper-based format?",
+  "back": "On the same day or up to about a week before or after the written parts."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What ID do you need on test day?",
+  "back": "The valid original document used for the booking."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "How long are IELTS results generally valid?",
+  "back": "Two years from the test date."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Is there a limit on IELTS retakes?",
+  "back": "No set limit, only date availability."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What does a booking confirmation tell you?",
+  "back": "Date, time, venue and the booking details to check."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Where should you check IELTS dates and fees in Germany?",
+  "back": "On the official provider websites."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What does IELTS for UKVI mean?",
+  "back": "A variant of IELTS provided for UK visa and immigration purposes."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What is the band scale for IELTS for UKVI?",
+  "back": "The same 0 to 9 scale as standard IELTS."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What is an Enquiry on Results?",
+  "back": "A request for a review of the marking of a test."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What does the Test Report Form show?",
+  "back": "The four skill bands and the overall band."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Why contact the centre early for special requirements?",
+  "back": "So arrangements such as equipment or timing can be prepared."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Do IDP and British Council tests differ in difficulty?",
+  "back": "No. The test and the marking standards are the same."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Are results from either provider accepted equally?",
+  "back": "Yes. Acceptance depends on the receiving institution's requirements."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What should you do if your booking name has a spelling error?",
+  "back": "Ask the provider to correct it before test day."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "What happens if you arrive after the reporting time?",
+  "back": "The centre may refuse entry and the fee may be lost."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Does a preparation course register you for the test?",
+  "back": "No. Registration is a separate booking with the provider."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Which format generally gives results sooner?",
+  "back": "Computer-delivered."
+ },
+ {
+  "domain": "booking_germany",
+  "front": "Who decides which score a university will accept?",
+  "back": "The receiving institution, not the test provider."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How long is the paper-based Listening transfer time?",
+  "back": "Ten minutes, to copy answers from the question paper to the answer sheet."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "What is different about answer transfer in computer-delivered Listening?",
+  "back": "Answers are typed directly on screen, so there is no ten minute transfer period."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Name the three IELTS sections taken on the same day without a break.",
+  "back": "Listening, Reading and Writing."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "When can Speaking be taken in the paper-based test?",
+  "back": "On the same day or up to about a week before or after the other sections."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How are Writing answers produced in the paper-based test?",
+  "back": "They are handwritten on the answer sheet."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How are Writing answers produced in the computer-delivered test?",
+  "back": "They are typed on screen, with a word counter shown."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How long is the Speaking test?",
+  "back": "About 11 to 14 minutes, in three parts."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Who conducts the Speaking test in both delivery modes?",
+  "back": "A trained examiner, face to face."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Which pencil rule applies on paper?",
+  "back": "Listening and Reading answers are written in pencil on a machine-readable sheet."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Can IELTS be taken on a computer?",
+  "back": "Yes. Computer-delivered IELTS has the same content and scoring as the paper test."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Is the Listening recording replayed?",
+  "back": "No, it is played once in both delivery modes."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How many questions are in Listening and in Reading?",
+  "back": "Forty each."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "How long does the Reading test last?",
+  "back": "60 minutes, with no extra transfer time."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "What is the usual time split for Writing?",
+  "back": "About 20 minutes for Task 1 and 40 minutes for Task 2."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "What are the parts of the Speaking test?",
+  "back": "Part 1 introduction and familiar topics, Part 2 the long turn, Part 3 the discussion."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "What can computer-delivered candidates do to Reading passages on screen?",
+  "back": "Highlight text and make notes."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Are Listening and Speaking the same for Academic and General Training?",
+  "back": "Yes, only Reading and Writing Task 1 differ."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Why is the Speaking test recorded?",
+  "back": "So the performance can be checked and reviewed, for instance in an enquiry on results."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "What is the first thing to do during the one minute in Speaking Part 2?",
+  "back": "Use the pencil and paper to jot down short notes on the cue card prompts."
+ },
+ {
+  "domain": "delivery_modes",
+  "front": "Does the score scale change with the delivery mode?",
+  "back": "No, both use bands 0 to 9 in whole and half bands."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What ID should a candidate bring to the test?",
+  "back": "The original ID named in the booking confirmation, usually a passport, with details matching the booking."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Are photocopies or phone images of a passport accepted?",
+  "back": "No. Candidates show the original document."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What if the name on the passport differs from the booking?",
+  "back": "Contact the provider or centre before test day so it can be corrected."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What happens at registration besides ID checking?",
+  "back": "Candidates are photographed, and the photograph appears on the Test Report Form."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Where do phones and smartwatches go on test day?",
+  "back": "Away from the desk, stored with other belongings before the test starts."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Which writing tool is used for paper Listening and Reading?",
+  "back": "A pencil, because the sheets are scanned and answers can be erased."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "How many times is each Listening recording played?",
+  "back": "Once. Candidates cannot ask for a repeat."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "How long is the answer transfer time in paper Listening?",
+  "back": "About 10 minutes at the end of Listening."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Is there transfer time in paper Reading?",
+  "back": "No. Answers go straight onto the sheet within the 60 minutes."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "How long does Writing last and how should it be split?",
+  "back": "60 minutes, about 20 on Task 1 and about 40 on Task 2."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "In what order are the written parts taken?",
+  "back": "Listening, Reading, then Writing, with no breaks between them."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "When can the Speaking test take place?",
+  "back": "On the same day as the written parts or up to a week before or after."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What must be done with a mobile phone in the test room?",
+  "back": "It is switched off and stored away as the centre instructs."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "How do candidates get an invigilator's help?",
+  "back": "By raising a hand and waiting quietly."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Can an invigilator explain test content or a word?",
+  "back": "No. They help with practical matters only."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "May candidates talk to each other in the test room?",
+  "back": "No. Talking or passing information may count as malpractice."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What happens if a candidate needs the toilet?",
+  "back": "Ask the invigilator. An escorted break may be allowed, and no time is added."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What happens if someone keeps writing after 'stop'?",
+  "back": "It can be treated as malpractice and may affect the result."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Can candidates take question papers home?",
+  "back": "No. Papers, answer sheets and notes stay in the room."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Name three examples of malpractice.",
+  "back": "Copying, impersonation and having a banned device in the room."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What can happen if malpractice is confirmed?",
+  "back": "Results can be cancelled and the case reported to receiving institutions."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "When should special arrangements be requested?",
+  "back": "At booking or well before test day, with supporting evidence."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What happens if a candidate arrives very late?",
+  "back": "She may be refused entry and could lose the fee."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What is the language of invigilator instructions in Germany?",
+  "back": "English."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Which marking document counts in Writing?",
+  "back": "The answer sheet. Notes on rough paper are not marked."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What do candidates do after losing a pencil in the test?",
+  "back": "Raise a hand. Many centres provide one, but candidates should bring their own."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "What should you do if you cannot hear the Listening recording?",
+  "back": "Raise a hand at once so the invigilator can respond."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "How can a candidate question a result?",
+  "back": "Apply through the test centre for an Enquiry on Results."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Are marked answer sheets returned to candidates?",
+  "back": "No. A re-mark is requested through an enquiry on results."
+ },
+ {
+  "domain": "test_day_rules",
+  "front": "Who sends results to institutions the candidate nominates?",
+  "back": "The test provider, directly, in electronic or paper form."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How is the IELTS overall band calculated?",
+  "back": "Add the four skill bands, divide by four and round to the nearest whole or half band."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What happens to an average ending in .25?",
+  "back": "It rounds up to the next half band, for example 6.25 becomes 6.5."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What happens to an average ending in .75?",
+  "back": "It rounds up to the next whole band, for example 6.75 becomes 7.0."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What overall band does an average of 6.125 give?",
+  "back": "6.0, because it is below .25 and rounds down to the whole band."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What overall band does an average of 6.625 give?",
+  "back": "6.5, because it falls between .25 and .75 and rounds to the half band."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What are the highest and lowest bands on the IELTS scale?",
+  "back": "Band 9 (expert user) is the highest and band 0 (did not attempt the test) is the lowest."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 9 descriptor?",
+  "back": "Expert user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 8 descriptor?",
+  "back": "Very good user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 7 descriptor?",
+  "back": "Good user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 6 descriptor?",
+  "back": "Competent user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 5 descriptor?",
+  "back": "Modest user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 4 descriptor?",
+  "back": "Limited user."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Which skills use raw scores converted to bands?",
+  "back": "Listening and Reading, scored by number of correct answers out of 40."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How are Writing and Speaking scored?",
+  "back": "By trained examiners using public band descriptors, not by a raw score."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How much does Writing Task 2 count compared with Task 1?",
+  "back": "About twice as much, so give it about 40 of the 60 minutes."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Name the four Writing criteria.",
+  "back": "Task Achievement (Task 1) or Task Response (Task 2), Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Name the four Speaking criteria.",
+  "back": "Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How are the criteria weighted within Writing or Speaking?",
+  "back": "Equally, each counts for one quarter."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Is there negative marking in Listening or Reading?",
+  "back": "No. Each correct answer earns one mark and wrong or blank answers lose nothing, so guess."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Is the Listening conversion table the same for Academic and General Training?",
+  "back": "Yes. Listening is identical in both modules, but Reading has separate tables."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Which module needs more correct Reading answers for the same band?",
+  "back": "General Training, because its texts are less demanding than Academic texts."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How does the approximate CEFR mapping run?",
+  "back": "About 4.0 to 5.0 is B1, 5.5 to 6.5 is B2, 7.0 to 8.0 is C1 and 8.5 to 9.0 is C2."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How long are IELTS results recommended as valid?",
+  "back": "Two years from the test date."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What lowest fourth skill gives overall 7.0 when the other three total 21.0?",
+  "back": "6.0, since a total of 27.0 gives an average of 6.75, which rounds up to 7.0."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Why is a minimum skill band important to universities?",
+  "back": "A high overall band can hide a weak skill, so many institutions set a floor for each skill."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What lowest total of four skill bands gives overall 6.5?",
+  "back": "25.0, an average of 6.25, which is the lowest average that rounds up to 6.5."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Band 0 meaning?",
+  "back": "The candidate did not attempt the test or gave nothing that could be assessed."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Spelling in Listening and Reading answers?",
+  "back": "British and American spellings are both accepted, if spelt correctly and used consistently."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "How is the overall IELTS band calculated?",
+  "back": "As the average of the four skill bands, rounded to the nearest half or whole band."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What is shown on the Test Report Form?",
+  "back": "The four skill bands, the overall band and the candidate's photograph."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Which skill has Pronunciation as a criterion?",
+  "back": "Speaking."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Which IELTS skills share the same test in both modules?",
+  "back": "Listening and Speaking."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Can IELTS report a band of 6.75?",
+  "back": "No. Bands are whole or half numbers only, so averages are rounded."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "What overall band does 7.25 round to?",
+  "back": "7.5, because an average ending in .25 rounds up to the next half band."
+ },
+ {
+  "domain": "band_scoring",
+  "front": "Which part of the score does a weak Task 2 hurt most?",
+  "back": "The Writing band, because Task 2 carries about twice the weight of Task 1."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How many recordings and questions does the IELTS Listening test have?",
+  "back": "Four recordings and 40 questions, the same for Academic and General Training."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What should you do in the pause before each Listening section?",
+  "back": "Read the questions and underline the key words you expect to hear."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Which sections of IELTS Listening are set in everyday social contexts?",
+  "back": "Sections 1 and 2: a conversation or form-filling in Section 1 and a monologue in Section 2."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Which sections of IELTS Listening are academic in setting?",
+  "back": "Sections 3 and 4: a discussion between up to four speakers in Section 3 and a lecture in Section 4."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What is a distractor in IELTS Listening?",
+  "back": "Information that sounds like the answer but is rejected, corrected or linked to a different detail later."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does a phrase such as 'sorry, I mean' signal?",
+  "back": "A self-correction: the information that follows replaces what was said before."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "In which order do the answers appear in the recording?",
+  "back": "In the same order as the questions, within each section."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What should you do in the preview time before each section?",
+  "back": "Read the questions, underline key words and predict the type of answer needed."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'NO MORE THAN TWO WORDS' mean for your answer?",
+  "back": "You may write one or two words, and any answer with three or more words is wrong."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How are hyphenated words counted in a word limit?",
+  "back": "As one word, for example 'head-office' counts as a single word."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How is a number counted when the instruction says 'AND/OR A NUMBER'?",
+  "back": "A number written in digits counts as a number and does not use up a word."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Does a spelling mistake lose the mark in Listening?",
+  "back": "Yes, a wrongly spelled answer is marked wrong, even when the word is correct."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Are both British and American spellings accepted?",
+  "back": "Yes, either is accepted as long as the spelling is correct."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Why do plurals matter in Listening answers?",
+  "back": "The answer must match the grammar of the sentence, so a missing -s can lose the mark."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How should 'double seven' be written in a code?",
+  "back": "As two sevens in a row: 77."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How do you tell fifteen from fifty by ear?",
+  "back": "Fifteen is stressed on the second syllable (fif-TEEN), and fifty on the first (FIF-ty)."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What time is 'half past eight'?",
+  "back": "8:30."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What time is 'quarter to nine'?",
+  "back": "8:45."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'used to' signal in a transcript?",
+  "back": "A past situation that has changed, so the answer is usually the present information."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'instead' usually signal?",
+  "back": "A replacement: the first plan or item is dropped and the new one is the answer."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'but' often introduce in a speaker's opinion?",
+  "back": "The speaker's real view, after an opinion that others hold or an earlier idea."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'at least eighteen' mean?",
+  "back": "Eighteen or older, so eighteen is included."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'contrary to popular belief' signal?",
+  "back": "The speaker is about to correct a common idea."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'in a nutshell' signal in a lecture?",
+  "back": "A short summary of the main idea."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How should you approach a map or plan question?",
+  "back": "Locate a known landmark first, then follow the directions such as opposite, next to or beyond."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Who is the 'you' in map directions such as 'on your left'?",
+  "back": "A person moving in the direction the speaker describes, so orientation follows the walk."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What should you do if you miss an answer?",
+  "back": "Leave it, move on at once to the next question and return to it only if time allows."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "Why is it risky to write an answer you heard early?",
+  "back": "The speaker may change or cancel it later, so a first mention is not always final."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What is the difference between 'the former' and 'the latter'?",
+  "back": "'The former' is the first of two items mentioned, and 'the latter' is the second."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What kind of word often fits a gap between a subject and a verb?",
+  "back": "An adverb, such as 'significantly' or 'rapidly'."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does a gap after 'a' or 'an' usually need?",
+  "back": "A singular countable noun or an adjective plus a noun."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How long is the paper-based Listening test, plus transfer time?",
+  "back": "About 30 minutes of listening plus 10 minutes to transfer answers to the answer sheet."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "When do you transfer answers in computer-delivered Listening?",
+  "back": "You type them as you listen, and you have about two minutes at the end to check."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'overview' of a speaker's argument mean in multiple-choice questions?",
+  "back": "The general position the speaker reaches by the end, not details mentioned on the way."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does a rising pause or hesitation such as 'um, well' often indicate?",
+  "back": "The speaker is uncertain and may be about to change an answer or correct themselves."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What does 'Choose TWO letters' require?",
+  "back": "Two correct options from the list, usually in any order."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "How do you write a spoken date such as 'the third of June'?",
+  "back": "3 June or June 3, in digits plus a month name, matching the form."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What should you check before you write an answer in a gap?",
+  "back": "That it fits the meaning and the grammar of the sentence and the word limit."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What is a common mistake with prices in Listening?",
+  "back": "Swapping digits, such as writing 15 for 50, or leaving out the currency sign."
+ },
+ {
+  "domain": "listening_strategy",
+  "front": "What is the benefit of predicting the answer before listening?",
+  "back": "You know what type of word or number to listen for and you recognise paraphrase faster."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does NO MORE THAN TWO WORDS AND/OR A NUMBER mean?",
+  "back": "Your answer can be up to two words, a number, or a mix such as one word and one number, but not more."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How are hyphenated words counted in Listening word limits?",
+  "back": "A hyphenated word such as part-time counts as one word."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What should you do if a speaker corrects a detail?",
+  "back": "Write the corrected detail. The first version is usually a distractor."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What is a distractor in a Listening task?",
+  "back": "Information that sounds like the answer but is changed, corrected or rejected later by the speaker."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Why preview the questions before the recording starts?",
+  "back": "To predict the type of answer, such as a number or a name, and to know what to listen for."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How do you write 'double five' in a phone number?",
+  "back": "As 55, two fives."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What do you write for 'oh' in a phone number?",
+  "back": "The digit 0."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Common number confusion in Listening?",
+  "back": "Thirteen and thirty, fifteen and fifty. Listen for the stress on the teen or ty ending."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How should you treat spelled-out names?",
+  "back": "Write each letter as you hear it, then check that the name looks right."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Do spelling mistakes cost marks in Listening?",
+  "back": "Yes. A misspelled answer is marked wrong, including missing plurals."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What matters about singular and plural in a gap?",
+  "back": "The form must match the recording, for example towels, not towel, if the speaker says towels."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'opposite' mean on a map task?",
+  "back": "Directly across from something, such as across the path."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'adjacent to' mean?",
+  "back": "Next to or beside."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'at the foot of the stairs' mean?",
+  "back": "At the bottom of the stairs."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'overlooks' mean in a plan description?",
+  "back": "Has a view over, so its windows face that place."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'bear left' mean?",
+  "back": "Take the left-hand branch at a gentle angle."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'between A and B' mean?",
+  "back": "In the space that separates the two named places."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How do you count exits on a roundabout?",
+  "back": "From the road you entered by, not counting the entry road."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What should you do first in a map task?",
+  "back": "Find the landmarks named in the recording on the plan, then follow the directions."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Why mark map labels immediately?",
+  "back": "The recording is played once, and the places follow the route in order."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Which Listening section is usually an everyday conversation between two speakers?",
+  "back": "Section 1, often about a booking or an inquiry."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Which section is usually an academic lecture?",
+  "back": "Section 4, a monologue on an academic subject."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What is the best plan if you miss an answer?",
+  "back": "Move on to the next question so that you do not miss more."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How do you write 'quarter past ten'?",
+  "back": "10.15."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How do you write 'twenty to nine'?",
+  "back": "8.40."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What should you do on the paper test after the recording?",
+  "back": "Transfer answers to the answer sheet during the time given."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does a currency sign before a gap tell you?",
+  "back": "The answer is a number or amount."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What is the 'final information wins' idea?",
+  "back": "If a speaker changes a detail, the last version is the answer."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How do you write a date such as 'the third of May'?",
+  "back": "3 May or 3rd May, with the month and the day as spoken."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'a minimum of six' mean?",
+  "back": "At least six, so the number to write is 6."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What is the danger of copying words from the question paper?",
+  "back": "They may not match the recording. The answer is what the speaker says."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "How should you treat an article in a gap with a two-word limit?",
+  "back": "Leave it out if it uses up the word count and is not needed by the sentence."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "Why do notes often paraphrase the speaker's words?",
+  "back": "To test understanding, so you listen for meaning rather than the same words."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What does 'ext.' on a form stand for?",
+  "back": "Extension, the number used inside an organisation after the main phone number."
+ },
+ {
+  "domain": "listening_tasks",
+  "front": "What is a plan labelling task?",
+  "back": "A task where you match places or rooms mentioned in the recording to letters on a plan."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'True' mean in a True/False/Not Given task?",
+  "back": "The statement agrees with the information in the passage, even if different words are used."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'False' mean in a True/False/Not Given task?",
+  "back": "The statement contradicts the information in the passage."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'Not Given' mean in a True/False/Not Given task?",
+  "back": "The passage contains no information that confirms or contradicts the statement."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How do Yes/No/Not Given questions differ from True/False/Not Given?",
+  "back": "They test the writer's views or claims, not facts, so you decide if the writer agrees, disagrees or says nothing."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "In which order do answers to True/False/Not Given questions appear in the passage?",
+  "back": "Usually in the same order as the questions, so you can work through the text from top to bottom."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Why are keywords in the statement not enough to find the answer?",
+  "back": "Passages usually paraphrase, so you need to look for synonyms and related ideas near the matching part."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is the most common trap with Not Given?",
+  "back": "Choosing False because the passage does not mention the idea, instead of noticing there is no information at all."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How should you treat words such as 'all', 'never' and 'always' in a statement?",
+  "back": "Check the passage carefully, because one exception or weaker word makes the statement False or Not Given."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is the difference between 'some' and 'all' in a statement?",
+  "back": "If the passage says only some, a statement saying all is usually False."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What should you do if the passage says 'may' or 'suggests' and the statement says 'proves'?",
+  "back": "The strength of the claim does not match, so the answer is usually Not Given or False."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How do you handle a statement with two ideas joined by 'and'?",
+  "back": "Both parts must match the passage, and if one part is missing the answer is Not Given or False."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How long should you spend on one Reading section?",
+  "back": "About 20 minutes, since 60 minutes covers three sections."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Should you use your own general knowledge to answer True/False/Not Given?",
+  "back": "No, use only the information in the passage, even if you know the answer from outside."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What can a changed number in a statement signal?",
+  "back": "A possible False answer, because the passage may give a different figure."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is paraphrasing in IELTS Reading?",
+  "back": "Saying the same idea in different words, such as 'rise' for 'increase'."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is a good first step with a True/False/Not Given statement?",
+  "back": "Underline its key words and think of synonyms before scanning the text."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Why should you not leave True/False/Not Given blank?",
+  "back": "There is no penalty for wrong answers, so always write an answer."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What makes a statement False instead of Not Given?",
+  "back": "The passage gives information that directly opposes the statement."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Can a statement be True when the passage uses a negative form?",
+  "back": "Yes, a negative passage phrase can match a positive statement, such as 'not cheap' for 'expensive'."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Which type of question tests the writer's opinions?",
+  "back": "Yes/No/Not Given questions."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Which answers are written for True/False/Not Given in the exam?",
+  "back": "True, False or Not Given, written in full on the answer sheet in capitals or lower case."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Is writing T, F or NG acceptable?",
+  "back": "Writing the full words is safer, because abbreviations may not be marked as correct."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'at least' or 'more than' tell you about a number?",
+  "back": "It sets a minimum, so 'about 40,000' does not confirm 'more than 40,000'."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How should you read a statement with 'because'?",
+  "back": "Check whether the passage gives the same cause, since a stated effect alone does not confirm the reason."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What kind of word can turn a True statement into False?",
+  "back": "A changed quantity, time, comparison or opposite verb, such as 'fell' for 'rose'."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Why is it risky to match only the first sentence of a paragraph?",
+  "back": "The detail needed for the answer is often later in the paragraph."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "If two statements seem to test the same sentence, what should you do?",
+  "back": "Re-read it carefully, since each question is usually tied to a different detail."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What should you do after finding the relevant sentence?",
+  "back": "Compare its meaning to the statement and decide if it agrees, contradicts or says nothing."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'Not Given' not mean?",
+  "back": "It does not mean the passage disagrees, only that the point is absent."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How does 'only' affect the meaning of a statement?",
+  "back": "It limits the claim, so the passage must show nothing else applies."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does a comparison such as 'more than' require?",
+  "back": "The passage must give information about both items being compared."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does the order 'first, then, later' in a statement need?",
+  "back": "The passage's sequence of events must match, otherwise the answer may be False."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How can you check a Not Given answer?",
+  "back": "Search for synonyms and the topic around where the answer should be and confirm that no sentence covers it."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Why is timing important for True/False/Not Given?",
+  "back": "Spending too long on one item reduces time for the rest, so mark it and return if needed."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is a distractor in a TFNG passage?",
+  "back": "A phrase that looks like the statement but differs in a detail such as a number or a time."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is the writer's claim in a Yes/No/Not Given question?",
+  "back": "A view, prediction or recommendation that the writer clearly makes in the text."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How can 'the writer seems to suggest' affect your answer?",
+  "back": "It shows a tentative view, so a statement that says 'proves' may not match."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What do adjectives like 'significant' or 'slight' do in a statement?",
+  "back": "They set the degree of an idea, so the passage must describe the same degree."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What does 'on average' mean in a statistic statement?",
+  "back": "It refers to a typical figure, so it does not confirm every individual case."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What tense clues can decide True or False?",
+  "back": "A change from past to future, or a plan versus a completed event, can make a statement False."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "Why is background knowledge dangerous in Yes/No/Not Given?",
+  "back": "The answer depends on what the writer says, not on what you personally believe."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is the best habit after you finish the section?",
+  "back": "Quickly check that each answer is written on the answer sheet and spelled correctly."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "How does a statement with 'recent' differ from one with 'long-term'?",
+  "back": "They refer to different time frames, so check the dates the passage gives."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "If the passage lists examples, does that confirm 'all'?",
+  "back": "No, a list of examples shows some cases, not necessarily all."
+ },
+ {
+  "domain": "reading_tfng",
+  "front": "What is a safe way to avoid confusing False and Not Given?",
+  "back": "Ask whether the passage contains the exact opposite or simply stays silent."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a matching headings task?",
+  "back": "Choose, from a list, the heading that best sums up the main idea of each paragraph."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "How are matching headings answers written on paper?",
+  "back": "As the roman numeral of the heading, for example iv."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Why does a headings list contain extra headings?",
+  "back": "They are distractors that fit no paragraph, so some stay unused."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does the example in a headings task tell you?",
+  "back": "One paragraph is already matched, so its heading is not used again."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What makes a good match between a heading and a paragraph?",
+  "back": "The heading covers the main idea of the whole paragraph, not just one detail."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a headings distractor trap?",
+  "back": "A heading that repeats words from the paragraph but changes the meaning."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Where is the main idea of a paragraph often found?",
+  "back": "Often in the first or last sentence, but check the whole paragraph."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a matching information task?",
+  "back": "Find the paragraph that contains a given piece of information."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Do matching information answers follow the text order?",
+  "back": "No, they can refer to any paragraph, so scan the whole text."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Can a paragraph letter be used twice in matching information?",
+  "back": "Yes, if the instructions say you may use any letter more than once."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a matching features task?",
+  "back": "Match statements to a list of people, places or items named in the text."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does NB mean in matching instructions?",
+  "back": "It marks a note, such as that letters can be used more than once."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a matching sentence endings task?",
+  "back": "Join the start of a sentence to the correct ending from a list."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "How should you approach sentence endings?",
+  "back": "Read the endings, find each start in the text, and check meaning and grammar."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "In which order do sentence endings questions follow the text?",
+  "back": "In the same order as the text."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Why must a sentence ending also fit grammatically?",
+  "back": "The joined sentence has to be correct, which can remove some options."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a paraphrase in IELTS Reading?",
+  "back": "The same idea said with different words, which is how questions refer to the text."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Why is scanning for exact words risky in matching tasks?",
+  "back": "The text usually paraphrases the question, so exact words may mislead."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does skimming mean?",
+  "back": "Reading quickly for the general idea of a text or paragraph."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does scanning mean?",
+  "back": "Searching quickly for a specific detail, such as a name, date or figure."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Which matching task uses roman numerals?",
+  "back": "Matching headings."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Which matching task often refers to named people?",
+  "back": "Matching features."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a sensible time target per Reading section?",
+  "back": "About twenty minutes each, since there is no extra transfer time."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Is there negative marking in IELTS Reading?",
+  "back": "No, so you should answer every question."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What should you do if a matching question seems too hard?",
+  "back": "Mark it, move on and return when time allows."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "How do other answers help in matching tasks?",
+  "back": "Each answer you confirm removes an option and narrows the rest."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a distractor?",
+  "back": "A wrong option made to look attractive, often using words from the text."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a topic sentence?",
+  "back": "A sentence, usually early in a paragraph, that states its main idea."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is a signpost word in a paragraph?",
+  "back": "A linking word such as however or therefore that shows how ideas relate."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does a word like however signal?",
+  "back": "A contrast with what was said before."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What does a word like therefore signal?",
+  "back": "A result or conclusion from the previous idea."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Why can an example sentence mislead when choosing a heading?",
+  "back": "It supports the main idea but does not state it, so it is only a detail."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "How can you check a chosen heading?",
+  "back": "Ask whether it fits every sentence in the paragraph, not just one."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "Do Academic and General Training Reading use matching tasks?",
+  "back": "Yes, both can include matching headings, information and features."
+ },
+ {
+  "domain": "reading_headings_matching",
+  "front": "What is the purpose of reading the headings first?",
+  "back": "It gives you a map of topics, so you can predict what each paragraph will cover."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Summary completion: what does NO MORE THAN TWO WORDS mean?",
+  "back": "The answer may contain one or two words from the passage, and a third word makes it wrong."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Does a hyphenated word such as long-term count as one word or two?",
+  "back": "One word. Long-term storage therefore counts as two words in total."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What does ONE WORD ONLY mean in a gap-fill task?",
+  "back": "Write a single word taken from the passage; any extra word loses the mark."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What does AND/OR A NUMBER add to a word limit?",
+  "back": "A number may be written in addition to the allowed words, as digits or as the text gives it."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Where do answers for summary completion come from when no word box is given?",
+  "back": "From the passage, copied with the exact wording and spelling."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What should you write when a summary task supplies a box of words A to H?",
+  "back": "The letter of the chosen word, not the word itself."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "In what order do summary completion answers usually appear?",
+  "back": "In the same order as the information in the passage."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Is a wrong answer penalised in IELTS Reading?",
+  "back": "No. Wrong answers lose no marks, so guess rather than leave a gap."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Does a spelling error cost the mark on a correct answer?",
+  "back": "Yes. The answer must be spelled correctly."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Are capital letters accepted in Reading answers?",
+  "back": "Yes, capitals are accepted if the spelling is right."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "How long is the Reading test, and how many questions does it have?",
+  "back": "60 minutes and 40 questions across three sections."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Is extra time given to transfer Reading answers on paper?",
+  "back": "No. Answers must be written on the answer sheet within the 60 minutes."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is a sensible time plan for three Reading sections?",
+  "back": "About 20 minutes per section, adjusted for difficulty."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What should you predict before searching for a summary gap answer?",
+  "back": "The type of word needed (noun, verb or adjective) from the words around the gap."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "A gap follows the word an. What does this tell you?",
+  "back": "The missing word starts with a vowel sound."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "How do wrong multiple-choice options usually trick candidates?",
+  "back": "They repeat words from the passage but change the meaning."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is the usual correct option in multiple choice like?",
+  "back": "A paraphrase of the passage that keeps its meaning without copying the wording."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is a distractor in Reading?",
+  "back": "A wrong option or detail that looks attractive because it uses words from the passage."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "In a choose-two question, are the two letters marked in order?",
+  "back": "No. Each correct letter earns a mark and either order is fine."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Should you use outside knowledge in Reading?",
+  "back": "No. Answer only according to what the passage says."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What should you do if a gap takes too long?",
+  "back": "Mark it, move on, and return if time remains."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "How do you find the part of a passage that a summary covers?",
+  "back": "Use keywords and names from the summary to locate the matching section."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What does the word limit apply to?",
+  "back": "The number of words you write in each answer, not the length of the passage."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is paraphrase, and why does it matter in Reading?",
+  "back": "Restating an idea in different words; questions rarely repeat the passage wording."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Why can a number in the passage be a trap in summary completion?",
+  "back": "Several numbers may appear, and only the one that matches the summary's meaning is correct."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What happens when an answer is one word over the limit?",
+  "back": "It is marked incorrect, even if the meaning is right."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is the best use of the last two minutes of Reading?",
+  "back": "Fill every empty gap with a best guess, since no marks are lost for wrong answers."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Why skim the summary before reading the text?",
+  "back": "It shows the topic and the order of ideas, which helps you locate each gap."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Which pencil or pen rule applies to paper-based Reading answers?",
+  "back": "Write the answers in pencil on the answer sheet."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is a signpost word and how does it help?",
+  "back": "A word such as however or therefore that shows contrast or result and points to where an answer sits."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Does the question booklet get marked on paper?",
+  "back": "No. Only the answer sheet is marked."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What is meant by a synonym trap in MCQ?",
+  "back": "An option that uses a word close in sound or form to the passage word but with a different meaning."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Why is reading the question stem first helpful in MCQ?",
+  "back": "It lets you read the passage with a target, and avoids being pulled toward attractive wrong options."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "What does an answer in the wrong form cost, such as a plural for a singular?",
+  "back": "The mark, because the answer must fit the sentence and match the passage."
+ },
+ {
+  "domain": "reading_completion_mcq",
+  "front": "Is it acceptable to change the form of a word to fit the gap?",
+  "back": "Only if the passage gives that form; otherwise copy the passage wording exactly."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "How long is IELTS Reading and how many questions?",
+  "back": "60 minutes and 40 questions, the same for Academic and General Training."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Is there extra transfer time in Reading?",
+  "back": "No. Answers must be on the answer sheet within the 60 minutes."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Is there negative marking in Reading?",
+  "back": "No. Wrong answers do not lose marks, so guess rather than leave blanks."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "How many marks is each Reading question worth?",
+  "back": "One mark each, 40 in total, converted to a band."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Do both modules share the same raw score to band table?",
+  "back": "No. General Training generally needs more correct answers for the same band."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Who normally takes Academic Reading?",
+  "back": "Candidates applying to universities and some professional bodies."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Who normally takes General Training Reading?",
+  "back": "Candidates for work experience, training below degree level and migration."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What kind of texts appear in Academic Reading?",
+  "back": "Authentic texts from books, journals, magazines and newspapers written for a non-specialist reader."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What is in General Training Section 1?",
+  "back": "Social survival texts such as notices, adverts and timetables."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What is in General Training Section 2?",
+  "back": "Work-related texts such as job descriptions, contracts and training materials."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What is in General Training Section 3?",
+  "back": "One longer, more complex text of general interest."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What is skimming?",
+  "back": "Reading quickly to get the gist and structure of a text."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What is scanning?",
+  "back": "Searching quickly for a specific name, date, number or keyword."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What time per section is a good guide?",
+  "back": "About 20 minutes for each of the three sections."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What if you cannot find an answer quickly?",
+  "back": "Mark it, move on and return later if time allows."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Why predict the type of answer before scanning?",
+  "back": "'Who' suggests a name, 'when' a date and 'how many' a number, which speeds the search."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Why are words in questions often different from the text?",
+  "back": "The text is paraphrased, so you must recognise synonyms and rephrasing."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Which clues help scanning?",
+  "back": "Capital letters, digits and the keywords from the question or their synonyms."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "How many sections does General Training Reading have?",
+  "back": "Three sections, with texts that grow longer and harder."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Do answers follow text order in completion tasks?",
+  "back": "Usually yes. Matching information tasks are the exception."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Why can an exact word match mislead you?",
+  "back": "Writers often use the same word in a different sense to create a distractor."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Is a glossary ever given in Academic Reading?",
+  "back": "Yes, when a text includes a technical term that a non-specialist may not know."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "How does difficulty change across General Training sections?",
+  "back": "It rises from Section 1 to Section 3."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "Why should you read the questions before the passage?",
+  "back": "They tell you what to look for while skimming and scanning."
+ },
+ {
+  "domain": "reading_gt_vs_academic",
+  "front": "What should you do if time is nearly over?",
+  "back": "Fill every blank with a best guess, since there is no penalty for wrong answers."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Name the four Writing Task 2 criteria.",
+  "back": "Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What is the Task 1 equivalent of Task Response?",
+  "back": "Task Achievement."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "How much does each Writing criterion count?",
+  "back": "Each of the four criteria carries 25 percent of the mark for that task."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "How does Task 2 compare with Task 1 in weight?",
+  "back": "Task 2 counts twice as much as Task 1 in the Writing score."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What are the minimum word counts for Task 1 and Task 2?",
+  "back": "At least 150 words for Task 1 and at least 250 words for Task 2."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Recommended time for Task 1 and Task 2?",
+  "back": "About 20 minutes for Task 1 and about 40 minutes for Task 2."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which criterion covers spelling?",
+  "back": "Lexical Resource, together with word choice, collocation and word formation."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which criterion covers punctuation?",
+  "back": "Grammatical Range and Accuracy."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which criterion covers paragraphing?",
+  "back": "Coherence and Cohesion."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What does Coherence and Cohesion measure?",
+  "back": "How logically ideas are organised and how well sentences and paragraphs are linked."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What does Lexical Resource measure?",
+  "back": "The range and accuracy of vocabulary, including collocation, style, spelling and word formation."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What does 'range' mean in Grammatical Range and Accuracy?",
+  "back": "The variety of sentence structures used, such as complex sentences, passives and conditionals."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which Task 1 feature is required in an Academic report?",
+  "back": "A clear overview of the main trends, differences or stages."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What is a typical Band 5 weakness in Academic Task 1?",
+  "back": "Details are recounted mechanically with no clear overview."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which Task 1 weakness is penalised under Task Achievement?",
+  "back": "Missing key features, wrong data, no overview, or too few words."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What must a General Training letter do to score well?",
+  "back": "Cover all bullet points, state its purpose clearly and keep a consistent, suitable tone."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Name the three tones of a General Training letter.",
+  "back": "Formal, semi-formal and informal."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which closing matches 'Dear Sir or Madam'?",
+  "back": "Yours faithfully."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which closing matches 'Dear Mr Brown'?",
+  "back": "Yours sincerely."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What does Band 9 Lexical Resource look like?",
+  "back": "Very natural and sophisticated vocabulary control with only rare slips."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 6 for Grammatical Range and Accuracy?",
+  "back": "A mix of simple and complex forms with limited flexibility, and errors that rarely impede meaning."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 7 for Coherence and Cohesion?",
+  "back": "Logical organisation with clear progression and a range of cohesive devices, with some under- or over-use."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 5 for Coherence and Cohesion?",
+  "back": "Some organisation, but inadequate, inaccurate or over-used cohesive devices and possible repetition."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 7 for Task Response?",
+  "back": "All parts addressed and a clear position presented throughout."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 6 for Task Response?",
+  "back": "A relevant position, though conclusions may become unclear or repetitive."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What marks Band 5 for Task Response?",
+  "back": "A position is expressed, but development is not always clear and the conclusion may be missing."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "How are memorised responses treated?",
+  "back": "They earn no credit for irrelevant memorised material, and heavily memorised answers are penalised."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What happens to an off-topic essay?",
+  "back": "It receives a very low Task Response mark, whatever the quality of the language."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Is handwriting a criterion?",
+  "back": "No, but words the examiner cannot read cannot be credited."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Is there a maximum length for Writing Task 1?",
+  "back": "No, there is only a minimum of 150 words, but a long answer can cost time for Task 2."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What is wrong with mechanical linking words?",
+  "back": "Starting every sentence with Firstly, Moreover or Furthermore is judged mechanical and lowers Coherence and Cohesion."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "What is a collocation error?",
+  "back": "Using words that do not normally go together, such as 'do a mistake' instead of 'make a mistake'."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Which Task 2 criterion looks at relevance and a clear position?",
+  "back": "Task Response."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "How is the average for one Writing task found?",
+  "back": "Add the four criterion bands and divide by four."
+ },
+ {
+  "domain": "writing_criteria",
+  "front": "Why can bullet points hurt a Task 2 answer?",
+  "back": "Task 2 needs connected, developed text, and notes do not show cohesion or developed sentences."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Minimum words: Writing Task 1",
+  "back": "150 words. Under-length responses are penalised in Task Achievement."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Minimum words: Writing Task 2",
+  "back": "250 words. Task 2 is assessed on Task Response, not Task Achievement."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Weight of Task 1 and Task 2 in the Writing band",
+  "back": "Task 1 counts one third and Task 2 counts two thirds of the Writing score."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Suggested time split in Writing",
+  "back": "About 20 minutes for Task 1 and about 40 minutes for Task 2."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "What is an overview in Academic Task 1?",
+  "back": "A short summary of the main trends or contrasts, with no detailed figures, usually placed after the introduction."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "What does Academic Task 1 ask you to do?",
+  "back": "Describe information from a graph, chart, table, diagram, process or map in your own words."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "What does General Training Task 1 ask you to write?",
+  "back": "A letter, formal, semi-formal or informal, covering three bullet points."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Sign-off for Dear Sir or Madam",
+  "back": "Yours faithfully."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Sign-off for a named recipient such as Dear Ms Weber",
+  "back": "Yours sincerely."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Register for a letter to a close friend",
+  "back": "Informal: contractions, friendly phrases and a warm sign-off."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Percentage points vs percent",
+  "back": "A rise from 20% to 35% is 15 percentage points, but a 75% relative increase."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Verbs for an upward trend",
+  "back": "Rise, grow, climb, increase, go up, and soar for a very large rise."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Verbs for a downward trend",
+  "back": "Fall, drop, decline, decrease, and plunge for a very large fall."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Verbs for no change",
+  "back": "Remain stable, stay constant, level off, plateau."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Peak and trough",
+  "back": "A peak is the highest point on a line, and a trough is the lowest point."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Why avoid opinions in Academic Task 1?",
+  "back": "The task asks for objective description of the data, so personal opinions and recommendations are off task."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Why avoid memorised introductions?",
+  "back": "Memorised text is not credited, and a mostly memorised response may score very low."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Linking words for contrast in Task 1",
+  "back": "However, whereas, while, in contrast, by comparison."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Linking words for sequence in a process",
+  "back": "First, then, next, after that, subsequently, finally."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Typical tense for a process diagram",
+  "back": "The present simple, mostly in the passive voice."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Typical tense for a graph covering past years",
+  "back": "The simple past, with the present perfect for change up to now."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Words that mean about, not exactly",
+  "back": "Approximately, roughly, around, nearly, almost."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Writing Task 1 criteria",
+  "back": "Task Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Describing a map: key language",
+  "back": "Changes such as was replaced by, was built, was extended, and positions like to the north of."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "What is a bullet point in GT Task 1?",
+  "back": "One of three prompts the letter should address fully, each ideally developed in its own paragraph."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Does Task 1 need a conclusion?",
+  "back": "Not necessarily. A clear overview matters more than a separate conclusion."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Grouping data in body paragraphs",
+  "back": "Group similar trends or categories together and compare them instead of listing each figure."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Doubled and halved",
+  "back": "A figure that goes from 12 to 24 has doubled, and from 24 to 12 has halved."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "What happens to words copied from the question?",
+  "back": "They are not counted toward the minimum, which may leave the response under length."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Formal complaint letter tone",
+  "back": "Polite and direct, with a clear description of the problem and a request for action."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Semi-formal letter tone",
+  "back": "Polite but friendly, often with a named greeting and some contractions."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Why vary vocabulary in Task 1?",
+  "back": "A range of accurate words supports Lexical Resource and avoids repeated phrases."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Subject-verb agreement example",
+  "back": "The number of cars has risen, because number is singular."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Fraction words for pie charts",
+  "back": "A quarter is 25%, a third is about 33%, half is 50%, and three quarters is 75%."
+ },
+ {
+  "domain": "writing_task1",
+  "front": "Time to check your Task 1",
+  "back": "Leave one or two minutes to check the figures, tenses and spelling."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "How many words are required in Task 2?",
+  "back": "At least 250 words."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "How much does Task 2 count in Writing?",
+  "back": "About two thirds of the Writing score, twice the weight of Task 1."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Suggested time for Task 2?",
+  "back": "About 40 minutes."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What are the four Writing criteria?",
+  "back": "Task Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a discussion essay?",
+  "back": "An essay that presents two views, often with the writer's own opinion."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a problem-solution essay?",
+  "back": "An essay that explains causes or effects of a problem and offers realistic solutions."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a two-part question essay?",
+  "back": "An essay that answers two direct questions in the prompt."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is an advantages-disadvantages essay?",
+  "back": "An essay that discusses both benefits and drawbacks and may give an overall judgement."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a thesis statement?",
+  "back": "A sentence that states the writer's main position or answer to the question."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is the minimum length for Writing Task 2?",
+  "back": "At least 250 words."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What belongs in a good conclusion?",
+  "back": "A short summary of the position and main reasons, with no new arguments."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Common essay structure?",
+  "back": "Introduction, two or three body paragraphs and a conclusion."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a paraphrase in an introduction?",
+  "back": "The prompt restated in different words while keeping the same meaning."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is penalised in Task 2 for memorised text?",
+  "back": "A response that does not answer the specific question, such as a prepared essay on another topic."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is the effect of an essay under 250 words?",
+  "back": "A penalty in Task Response."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What does 'To what extent do you agree?' require?",
+  "back": "A clear position showing how far you agree, with reasons."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Which linking word shows contrast?",
+  "back": "However, or on the other hand."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Which linking phrase shows result?",
+  "back": "As a result, or consequently."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Which phrase introduces an example?",
+  "back": "For instance, or for example."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a counter-argument?",
+  "back": "An opposing idea that the writer mentions and then answers."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Why develop ideas with examples?",
+  "back": "Examples explain and support a point, which improves Task Response."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a fault of overusing linking words?",
+  "back": "Cohesion sounds mechanical, which lowers Coherence and Cohesion."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Is informal language suitable in Task 2?",
+  "back": "No. A formal, neutral register is expected."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "Can you use personal experience as an example?",
+  "back": "Yes, if it is relevant and supports the argument."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "How long should planning take?",
+  "back": "About five minutes, leaving the rest of the time for writing and checking."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is off-topic writing?",
+  "back": "A response that does not answer the question, which limits Task Response."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What does Lexical Resource assess?",
+  "back": "Range and accuracy of vocabulary, including collocation and spelling."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What does Grammatical Range and Accuracy assess?",
+  "back": "Variety of sentence structures and the accuracy of grammar and punctuation."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is paragraphing assessed under?",
+  "back": "Coherence and Cohesion."
+ },
+ {
+  "domain": "writing_task2",
+  "front": "What is a first conditional?",
+  "back": "If plus present simple, then will plus verb, for a realistic future possibility."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Number of parts in IELTS Speaking",
+  "back": "Three: introduction and interview, a long turn, and a discussion."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Total length of the Speaking test",
+  "back": "About 11 to 14 minutes."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Part 1 topics",
+  "back": "Familiar subjects such as home, family, work, studies and hobbies."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Part 2 preparation time",
+  "back": "One minute, with paper and pencil for notes."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Part 2 speaking time",
+  "back": "One to two minutes without interruption."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Part 3 content",
+  "back": "A discussion of abstract ideas related to the Part 2 topic."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Four Speaking criteria",
+  "back": "Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Are the four criteria weighted equally?",
+  "back": "Yes, each counts equally toward the Speaking band."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What does Fluency mean in Speaking?",
+  "back": "Speaking at a natural pace and length without long pauses, with ideas linked logically."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What does Lexical Resource assess in Speaking?",
+  "back": "The range and accuracy of vocabulary, including paraphrase and less common words."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What does Grammatical Range assess?",
+  "back": "A mix of simple and complex structures, and how accurately they are used."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What does Pronunciation assess?",
+  "back": "Clarity, stress, rhythm and intonation, not a particular accent."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Is a native-like accent required?",
+  "back": "No. Being easy to understand matters more than sounding like a native speaker."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What is paraphrase in Speaking?",
+  "back": "Saying the same idea in different words, useful when you forget a word."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "What can you do if you do not understand a question?",
+  "back": "Politely ask the examiner to repeat or rephrase it."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Is the Speaking test recorded?",
+  "back": "Yes, it is audio recorded and the recording may be used to review the score."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Are Speaking scores given at the end of the test?",
+  "back": "No. Scores are released with the official results."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Same Speaking test for Academic and GT?",
+  "back": "Yes, the format and criteria are the same for both modules."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Rounding-off questions",
+  "back": "One or two short questions the examiner may ask after the Part 2 long turn."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "How to develop a Part 1 answer",
+  "back": "Give a direct answer, add a reason, and then an example or detail."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Useful structure for Part 2",
+  "back": "Follow the card points in order, add detail, and finish with a short personal comment."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Linking phrase for contrast",
+  "back": "However, on the other hand, whereas."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Linking phrase to add a point",
+  "back": "In addition, moreover, what is more."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Why not memorise whole answers?",
+  "back": "Examiners can tell, and memorised speech sounds unnatural and may lower fluency."
+ },
+ {
+  "domain": "speaking_parts_criteria",
+  "front": "Is it acceptable to self-correct?",
+  "back": "Yes, occasional self-correction is natural, but frequent repairs reduce fluency."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is the third conditional structure?",
+  "back": "If + past perfect, would have + past participle, for an unreal past situation."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is the second conditional structure?",
+  "back": "If + past simple, would + base verb, for an unreal or unlikely present or future."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is the first conditional structure?",
+  "back": "If + present simple, will + base verb, for a real possibility."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "When do you use 'fewer' and when 'less'?",
+  "back": "'Fewer' with countable plurals (fewer cars) and 'less' with uncountable nouns (less traffic)."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which verb form follows 'look forward to'?",
+  "back": "The -ing form, because 'to' is a preposition (look forward to hearing)."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which verb form follows 'despite'?",
+  "back": "A noun phrase or an -ing form, with no 'of' (despite the rain, despite being late)."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is the difference between 'affect' and 'effect'?",
+  "back": "'Affect' is mainly a verb meaning influence, and 'effect' is mainly a noun meaning result."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which words link contrasting ideas formally?",
+  "back": "However, nevertheless, whereas, although and in contrast."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which words introduce an example?",
+  "back": "For example, for instance, such as and to illustrate."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which words show result?",
+  "back": "Therefore, consequently, as a result and thus."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which words add a further point?",
+  "back": "Moreover, furthermore, in addition and besides."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is a collocation?",
+  "back": "Two or more words that are naturally used together, such as 'carry out research'."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which collocation goes with 'attention'?",
+  "back": "Draw attention to, pay attention to and attract attention."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which verb collocates with 'a decision'?",
+  "back": "Make a decision, not 'do a decision'."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which verb collocates with 'a mistake'?",
+  "back": "Make a mistake."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "When is 'the number of' singular or plural?",
+  "back": "'The number of' takes a singular verb, and 'a number of' takes a plural verb."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is paraphrasing?",
+  "back": "Restating an idea in different words and structures while keeping the meaning."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is a non-defining relative clause?",
+  "back": "An extra-information clause set off by commas, such as 'My brother, who lives in Munich, is an engineer'."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Why is 'peoples' usually wrong in Task 1 descriptions?",
+  "back": "'People' is already plural and takes no -s in the usual sense."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is parallel structure?",
+  "back": "Using the same grammatical form for items in a list, such as swimming, cycling and hiking."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "How do reported questions order their words?",
+  "back": "Like statements, with no inversion: 'She asked where I had been'."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What does 'It's' stand for, and what does 'its' show?",
+  "back": "'It's' is 'it is' or 'it has', and 'its' shows possession."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "What is a misplaced modifier?",
+  "back": "A descriptive phrase attached to the wrong noun, which changes or confuses the meaning."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which article is used before 'honest'?",
+  "back": "'An', because the word starts with a vowel sound."
+ },
+ {
+  "domain": "grammar_vocab_paraphrase",
+  "front": "Which article is used before 'university'?",
+  "back": "'A', because the word starts with a /j/ consonant sound."
+ }
+]
